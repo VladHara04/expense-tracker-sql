@@ -23,6 +23,7 @@ JOIN categories ON expenses.category_id = categories.category_id;
 
 
 🛠️ Installation & Usage
+
 Download and install DBeaver or any SQLite browser.
 
 Run the code from schema.sql to build the tables.
